@@ -1,0 +1,49 @@
+{
+    "name": "lizzyman04/file-router-symfony",
+    "description": "Symfony adapter for lizzyman04/file-router — Next.js-style file-based routing via a custom route loader.",
+    "type": "symfony-bundle",
+    "keywords": ["symfony", "router", "routing", "file-based-routing", "nextjs", "route-loader"],
+    "homepage": "https://github.com/lizzyman04/file-router-symfony",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Arlindo",
+            "email": "admin@tudocomlizzyman.com",
+            "homepage": "https://lizzyman04.omeu.space",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "lizzyman04/file-router": "dev-main",
+        "symfony/config": "^6.4|^7.0",
+        "symfony/routing": "^6.4|^7.0",
+        "symfony/http-foundation": "^6.4|^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "symfony/http-kernel": "^6.4|^7.0",
+        "symfony/event-dispatcher": "^6.4|^7.0"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/lizzyman04/file-router"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "FileRouter\\Symfony\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FileRouter\\Symfony\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
